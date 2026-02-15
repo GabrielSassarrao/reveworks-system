@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Definindo as cores do RêveWorks direto aqui */
+  --color-primary: #3B82F6;
+  --color-secondary: #10B981;
+  --color-accent: #F59E0B;
+  --color-error: #EF4444;
+  --color-background: #F9FAFB;
+  --color-surface: #FFFFFF;
+  --color-text: #111827;
+  
+  --font-sans: Inter, sans-serif;
+}
+
+/* Aplicando ao corpo da página */
+body {
+  @apply bg-background text-text font-sans;
+}

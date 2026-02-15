@@ -1,0 +1,23 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Landing from './pages/Landing';
+import Login from './pages/Login';
+import { BrowserRouter... }
+BATATA  <-- Escreva isso aqui para quebrar o código de propósito
+import Landing...
+import Dashboard from './pages/Dashboard';
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        {/* Rotas Oficiais */}
+        <Route path="/" element={<Landing />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+
+        {/* Rota de Teste (Coringa) - Se cair aqui, o App.tsx atualizou! */}
+        <Route path="*" element={<h1 style={{color: 'red', fontSize: 30, textAlign: 'center', marginTop: 50}}>ERRO 404: Página não encontrada, mas o App.tsx está lendo as rotas!</h1>} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
